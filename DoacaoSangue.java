@@ -19,5 +19,6 @@ public class DoacaoSangue {
         }else {
             System.out.println("Motivo: Deve ter entre 18 e 65 anos.");
         }
+        scanner.close();
     }
 }
